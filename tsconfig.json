@@ -1,6 +1,6 @@
 {
   "compilerOptions": {
-    "module": "commonjs",
+    "module": "node16",
     "noImplicitAny": true,
     "removeComments": false,
     "preserveConstEnums": true,
@@ -10,7 +10,8 @@
     "inlineSources": true,
     "declaration": true,
     "outDir": "dist",
-    "moduleResolution": "node",
+    "types": [ "node", "jest" ],
+    "moduleResolution": "node16",
     "target": "ES6",
     "strict": true,
     "lib": [
