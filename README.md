@@ -1,6 +1,6 @@
 # semaphore-promise
 
-Promise based, TypeScript compatible semaphore library.
+Promise based, TypeScript compatible [Semaphore][sema] library.
 Now works again for JavaScript!¹
 
 ```js
@@ -21,6 +21,8 @@ import { Semaphore } from 'semaphore-promise';
 
 ¹ Previous versions threw `TypeError: Semaphore is not a constructor` in JavaScript,
 but not in TypeScript. Sorry for that.
+
+[sema]: https://en.wikipedia.org/wiki/Semaphore_(programming)
 
 ## API
 
