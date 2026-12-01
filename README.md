@@ -1,6 +1,7 @@
 # semaphore-promise
 
 Promise based, TypeScript compatible semaphore library.
+Now works again for JavaScript!¹
 
 ```js
 const Semaphore = require( 'semaphore-promise' );
@@ -18,6 +19,8 @@ This library can be used in **TypeScript** files as well.
 import { Semaphore } from 'semaphore-promise';
 ```
 
+¹ Previous versions threw `TypeError: Semaphore is not a constructor` in JavaScript,
+but not in TypeScript. Sorry for that.
 
 ## API
 
@@ -45,8 +48,8 @@ Returns a *release* function which is needed to `release()` the semaphore again.
 
 ## Changelog
 
-* Upcoming
-  * **Fixed:** Constructor does not throw `not a constructor` anymore in JavaScript
+* **v1.4.5** (2026-12-01)
+  * **Fixed:** Constructor does not throw `TypeError: Semaphore is not a constructor` anymore in JavaScript
 * **v1.4.4** (2026-05-24)
   * Dev dependencies updated
 * **v1.4.3** (2025-06-10)
