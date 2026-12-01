@@ -146,3 +146,7 @@ export class Semaphore {
 }
 
 export default Semaphore;
+
+// CommonJS interop: make `require( 'semaphore-promise' )` (and a default import in an .mjs file)
+// return the class itself. `.Semaphore` and `.default` stay available for named/default imports.
+module.exports = Object.assign( Semaphore, { Semaphore, default: Semaphore, __esModule: true } );
