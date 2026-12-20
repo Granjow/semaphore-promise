@@ -50,6 +50,8 @@ Returns a *release* function which is needed to `release()` the semaphore again.
 
 ## Changelog
 
+* **v1.4.6** (2026-12-20)
+  * Changed: Bump dev dependencies with vulnerabilities
 * **v1.4.5** (2026-12-01)
   * **Fixed:** Constructor does not throw `TypeError: Semaphore is not a constructor` anymore in JavaScript
 * **v1.4.4** (2026-05-24)
